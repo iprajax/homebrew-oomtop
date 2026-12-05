@@ -15,23 +15,23 @@ class Oomtop < Formula
   # inside the innermost on_arm/on_intel blocks.
   on_macos do
     on_arm do
-      url "https://github.com/iprajax/oomtop/releases/download/v0.1.0/oomtop-0.1.0-universal-apple-darwin.tar.gz"
-      sha256 "8a1301cf1b50c34c92002b1c01017f6294db3e254f0e2cd32373a223c1846e40"
+      url "https://github.com/iprajax/oomtop/releases/download/v0.2.0/oomtop-0.2.0-universal-apple-darwin.tar.gz"
+      sha256 "120865f7280db20c3b1c3570768f8e41adafde72fd67d5518f73d2b5cb425d40"
     end
     on_intel do
-      url "https://github.com/iprajax/oomtop/releases/download/v0.1.0/oomtop-0.1.0-universal-apple-darwin.tar.gz"
-      sha256 "8a1301cf1b50c34c92002b1c01017f6294db3e254f0e2cd32373a223c1846e40"
+      url "https://github.com/iprajax/oomtop/releases/download/v0.2.0/oomtop-0.2.0-universal-apple-darwin.tar.gz"
+      sha256 "120865f7280db20c3b1c3570768f8e41adafde72fd67d5518f73d2b5cb425d40"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/iprajax/oomtop/releases/download/v0.1.0/oomtop-0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f84a84578605b24ad2d18934c70ac9aaf0ce05321f41bdc200b9c17b8a8f418b"
+      url "https://github.com/iprajax/oomtop/releases/download/v0.2.0/oomtop-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "58bbec46c173c7f2585c38be3e51c5bc38f415e82d28a36633e281d742bc034f"
     end
     on_arm do
-      url "https://github.com/iprajax/oomtop/releases/download/v0.1.0/oomtop-0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a5bf5a795d40e9aaeccbc6255d7b49dc1c68bce9b5523fa78c86eb765ac1bc83"
+      url "https://github.com/iprajax/oomtop/releases/download/v0.2.0/oomtop-0.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a28ec596e23c053a49718caebac04e9322630f0387dda2971e5680304f83b3a0"
     end
   end
 
